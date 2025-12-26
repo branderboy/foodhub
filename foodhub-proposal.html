@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub For Business SEO Strategy</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fff;
+            color: #000;
+            line-height: 1.6;
+        }
+        
+        .section {
+            padding: 4rem 2rem;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .hero {
+            background: #000;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 4rem 2rem;
+        }
+        
+        .hero h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            line-height: 0.95;
+            margin-bottom: 3rem;
+            letter-spacing: -0.04em;
+        }
+        
+        .hero .highlight {
+            color: #FF4D00;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            line-height: 1.6;
+            color: rgba(255,255,255,0.85);
+            max-width: 800px;
+            margin-bottom: 2rem;
+        }
+        
+        h2 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 2rem;
+            letter-spacing: -0.03em;
+        }
+        
+        h3 {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        
+        p {
+            font-size: 1.25rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            color: #333;
+        }
+        
+        .white-section {
+            background: #fff;
+        }
+        
+        .black-section {
+            background: #000;
+            color: #fff;
+        }
+        
+        .black-section h2,
+        .black-section h3 {
+            color: #fff;
+        }
+        
+        .black-section p {
+            color: rgba(255,255,255,0.85);
+        }
+        
+        .scope-box {
+            background: #f8f8f8;
+            padding: 3rem;
+            margin: 2rem 0;
+            border-left: 6px solid #FF4D00;
+            position: relative;
+        }
+        
+        .scope-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, transparent 50%, rgba(255,77,0,0.05) 50%);
+        }
+        
+        .scope-box h3 {
+            margin-top: 0;
+        }
+        
+        .scope-box ul {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+        
+        .scope-box li {
+            padding: 0.75rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 1.125rem;
+        }
+        
+        .scope-box li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #FF4D00;
+            font-weight: 700;
+        }
+        
+        .tools-section {
+            background: #000;
+            color: #fff;
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tool-card {
+            background: #1a1a1a;
+            border: 2px solid #333;
+            padding: 1.5rem 1.25rem;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-4px);
+            border-color: #FF4D00;
+            background: #222;
+        }
+        
+        .tool-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #FF4D00;
+            font-weight: 900;
+        }
+        
+        .tool-icon::before {
+            content: '✓';
+        }
+        
+        .tool-name {
+            font-size: 1.125rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tool-desc {
+            font-size: 0.9rem;
+            color: #999;
+            line-height: 1.5;
+            margin: 0;
+        }
+        
+        .method-list {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+        }
+        
+        .method-item {
+            background: #1a1a1a;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid #FF4D00;
+            transition: all 0.3s;
+        }
+        
+        .method-item:hover {
+            background: #222;
+            transform: translateX(8px);
+        }
+        
+        .method-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #FF4D00;
+            margin-bottom: 0.75rem;
+        }
+        
+        .method-desc {
+            font-size: 1.125rem;
+            color: rgba(255,255,255,0.85);
+            margin: 0;
+        }
+        
+        .tools-section h2 {
+            color: #FF4D00;
+        }
+        
+        .tools-section p {
+            color: rgba(255,255,255,0.85);
+        }
+        
+        .observation {
+            margin: 2rem 0;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid #f0f0f0;
+            position: relative;
+        }
+        
+        .observation::after {
+            content: '• • •';
+            position: absolute;
+            bottom: -0.75rem;
+            left: 0;
+            color: #FF4D00;
+            font-size: 1.5rem;
+            letter-spacing: 0.5rem;
+        }
+        
+        .observation:last-child {
+            border-bottom: none;
+        }
+        
+        .observation:last-child::after {
+            display: none;
+        }
+        
+        .observation h3 {
+            color: #000;
+            margin-bottom: 1.5rem;
+        }
+        
+        .observation-label {
+            font-size: 0.875rem;
+            color: #666;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .observation-label::before {
+            content: '◆';
+            color: #FF4D00;
+            font-size: 0.75rem;
+        }
+        
+        .separator {
+            width: 100%;
+            height: 3px;
+            background: #FF4D00;
+            margin: 4rem 0;
+        }
+        
+        .highlight-text {
+            background: linear-gradient(180deg, transparent 60%, #FFE5D9 60%);
+            padding: 0 4px;
+        }
+        
+        .accent-line {
+            width: 80px;
+            height: 4px;
+            background: #FF4D00;
+            margin: 0 0 2rem 0;
+        }
+        
+        .cta {
+            background: #000;
+            color: #fff;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .cta h2 {
+            color: #FF4D00;
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta p {
+            font-size: 1.35rem;
+            color: rgba(255,255,255,0.85);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        
+        .cta a {
+            color: #FF4D00;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.75rem;
+            display: inline-block;
+            margin: 1rem 0;
+        }
+        
+        .step-card {
+            background: #f8f8f8;
+            padding: 2rem;
+            margin: 1.5rem 0;
+            border-left: 4px solid #FF4D00;
+            position: relative;
+        }
+        
+        .step-number {
+            position: absolute;
+            top: 1.5rem;
+            right: 2rem;
+            font-size: 4rem;
+            font-weight: 900;
+            color: rgba(255,77,0,0.15);
+            line-height: 1;
+        }
+        
+        .step-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #000;
+            margin-bottom: 1rem;
+        }
+        
+        .step-content {
+            font-size: 1.125rem;
+            line-height: 1.7;
+            color: #333;
+            margin: 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            h2 { font-size: 2.5rem; }
+            h3 { font-size: 1.5rem; }
+            p { font-size: 1.1rem; }
+            .section { padding: 5rem 1.5rem; }
+            .tools-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+    <div class="container">
+        <h1>FoodHub For Business <span class="highlight">SEO Strategy</span></h1>
+        <p>You're looking for someone to audit and optimize your For Business site - technical SEO, on-page optimization, conversion focus, performance monitoring.</p>
+        <p>Your commission-free model is strong differentiation. The For Business site needs to convert restaurant owners effectively when they find you.</p>
+        <p>Here's how I'd approach this work.</p>
+    </div>
+</div>
+
+<!-- Scope -->
+<div class="section white-section">
+    <div class="container">
+        <div class="accent-line"></div>
+        <h2>What This Engagement Covers</h2>
+        
+        <div class="scope-box">
+            <h3>6-Month Deliverables (For Business Site Only)</h3>
+            <ul>
+                <li>Technical audit of the For Business site only</li>
+                <li>SEO roadmap tied to B2B lead acquisition</li>
+                <li>Keyword mapping for restaurant tech decision-makers</li>
+                <li>On-page optimization for existing and new For Business pages</li>
+                <li>Core Web Vitals fixes implemented with engineering</li>
+                <li>Conversion improvements on signup and demo flows</li>
+                <li>Monthly reporting tied to leads, not vanity metrics</li>
+            </ul>
+            <p style="margin-top: 2rem; font-size: 1.125rem; margin-bottom: 1rem;"><strong>Everything below is scoped to the For Business website only.</strong> No platform SEO, consumer marketplace pages, or restaurant-level SEO unless requested.</p>
+            <p style="font-size: 1.125rem; margin-bottom: 0;"><strong>Success for this engagement is measured by qualified organic leads and conversion quality, not traffic volume alone.</strong></p>
+        </div>
+    </div>
+</div>
+
+<!-- Tools & Methods -->
+<div class="section tools-section">
+    <div class="container">
+        <div class="accent-line"></div>
+        <h2>Tools & Methods I Use</h2>
+        
+        <p style="font-size: 1.5rem; margin-bottom: 2rem;">I don't use generic playbooks. Not every tool is used at once. Selection depends on what the For Business site actually needs.</p>
+        
+        <div class="tools-grid">
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Screaming Frog</div>
+                <p class="tool-desc">Deep site crawls to map architecture, identify broken links, orphaned pages, redirect chains</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Google Search Console</div>
+                <p class="tool-desc">Performance data extraction, indexation monitoring, Core Web Vitals tracking</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">GA4</div>
+                <p class="tool-desc">Conversion funnel analysis, traffic attribution, user journey mapping</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Structured Data</div>
+                <p class="tool-desc">Schema markup implementation - Organization, LocalBusiness, FAQPage, BreadcrumbList</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">DataForSEO API</div>
+                <p class="tool-desc">Competitive SERP analysis, keyword volume data, ranking tracking at scale</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Reddit Scraping</div>
+                <p class="tool-desc">Real conversations from restaurant owners - pain points, alternatives they're searching for</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Review Mining</div>
+                <p class="tool-desc">Extract language patterns from G2, Capterra, Trustpilot - how buyers actually describe solutions</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Programmatic SEO</div>
+                <p class="tool-desc">Scalable page generation frameworks for location-based or comparison content when needed</p>
+            </div>
+            
+            <div class="tool-card">
+                <div class="tool-icon"></div>
+                <div class="tool-name">Ahrefs/SEMrush</div>
+                <p class="tool-desc">Backlink analysis, competitor gap identification, content opportunity mapping</p>
+            </div>
+        </div>
+        
+        <h3 style="margin-top: 3rem; color: #FF4D00;">How These Tools Work Together</h3>
+        
+        <ul class="method-list">
+            <li class="method-item">
+                <div class="method-title">Data Gathering → Insight Extraction</div>
+                <p class="method-desc">Screaming Frog finds technical issues. Search Console shows what's indexing. GA4 reveals where leads drop. Reddit/reviews show actual buyer language. DataForSEO API quantifies opportunity size.</p>
+            </li>
+            
+            <li class="method-item">
+                <div class="method-title">Competitive Intelligence → Strategic Positioning</div>
+                <p class="method-desc">Ahrefs shows competitor backlink profiles. DataForSEO reveals their SERP coverage. Review mining extracts messaging patterns. This tells us exactly where to compete and what language converts.</p>
+            </li>
+            
+            <li class="method-item">
+                <div class="method-title">Implementation → Measurement</div>
+                <p class="method-desc">Structured data gets pages rich snippets. Programmatic frameworks can be used if needed for For Business use cases such as structured comparison or resource pages. Search Console tracks indexation. GA4 measures conversion impact. Everything ties to lead acquisition.</p>
+            </li>
+        </ul>
+        
+        <p style="font-size: 1.35rem; margin-top: 2rem;">The tools are commodities. What matters is knowing which questions to ask and how to translate data into actionable improvements that drive B2B conversions.</p>
+    </div>
+</div>
+
+<!-- Approach -->
+<div class="section white-section">
+    <div class="container">
+        <div class="accent-line"></div>
+        <h2>My Approach to Your Needs</h2>
+        
+        <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-title">Data Extraction & Baseline</div>
+            <p class="step-content">Pull everything from Google Search Console to understand current performance, run a complete Screaming Frog crawl to map site architecture and identify technical issues, analyze GA4 to see where B2B leads are dropping off in your conversion funnel. <span class="highlight-text">This gives me the baseline and shows what's actually broken versus what's just suboptimal.</span></p>
+        </div>
+        
+        <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-title">Technical Fixes</div>
+            <p class="step-content">Core Web Vitals optimization prioritized by traffic value, crawlability issues resolved with your engineering team, structured data implementation for Organization schema, LocalBusiness for any location pages, FAQPage for support content. <span class="highlight-text">I work directly with your engineers to implement fixes, not just hand off recommendations.</span></p>
+        </div>
+        
+        <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-title">On-Page Optimization</div>
+            <p class="step-content">Metadata aligned to keyword research for B2B SaaS and restaurant tech audiences, header structure fixes, internal linking architecture that pushes authority to your conversion pages. <span class="highlight-text">Every change is tied to either improving rankings for target keywords or increasing conversion rates for existing traffic.</span></p>
+        </div>
+        
+        <div class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-title">Content Strategy</div>
+            <p class="step-content">Identify gaps where high-value B2B keywords have no corresponding landing pages, create conversion-focused pages for restaurant tech buyer personas, optimize existing content without degrading readability. <span class="highlight-text">The goal is capturing restaurant owners at the bottom of the funnel when they're actively evaluating delivery platforms.</span></p>
+        </div>
+        
+        <div class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-title">Backlink Acquisition</div>
+            <p class="step-content">Target restaurant industry publications, SaaS review sites, and local business directories - focused specifically on links to the For Business subdomain. I support backlink acquisition through guest content, editorial mentions, and partnerships that drive both referral traffic and domain authority.</p>
+        </div>
+        
+        <div class="step-card">
+            <div class="step-number">6</div>
+            <div class="step-title">Performance Monitoring</div>
+            <p class="step-content">Weekly Search Console analysis to catch indexation issues early, monthly GA4 reporting on organic traffic and conversion attribution, A/B testing recommendations for CTAs and form optimization. <span class="highlight-text">You get a performance dashboard showing rankings, traffic, conversions, and commercial impact tied directly to the SEO work.</span></p>
+        </div>
+        
+        <p style="margin-top: 2rem; font-size: 1.25rem;">Target outcomes by month 6 include a technically sound For Business site, <span class="highlight-text">measurable improvements in page 1 visibility for priority keywords, meaningful organic traffic growth, and improved lead conversion efficiency</span> — with benchmarks defined after baseline analysis.</p>
+    </div>
+</div>
+
+<!-- Observations -->
+<div class="section white-section" style="padding-top: 2rem;">
+    <div class="container">
+        <div class="accent-line"></div>
+        <h2>Observations Noticed During Audit</h2>
+        
+        <p style="font-size: 1.5rem; margin-bottom: 2rem; color: #666;">While conducting competitor research for the For Business keyword mapping, I'll likely notice gaps in FoodHub's broader search presence. These don't affect this engagement but are worth surfacing. No action required.</p>
+        
+        <div class="observation">
+            <div class="observation-label">OBSERVATION #1</div>
+            <h3>Competitor Pain Point Searches Aren't Mapped</h3>
+            
+            <p>While reviewing how restaurant owners search for alternatives, I noticed competitors consistently appear on "commission-free alternative" and "DoorDash alternative" searches where FoodHub is rarely present. This doesn't affect the For Business work, but it's a visibility gap worth being aware of.</p>
+            
+            <p><strong>Why it matters:</strong> Restaurant owners actively evaluating platforms often search for alternatives before ever typing a brand name. These searches represent switch intent that's currently not being captured.</p>
+            
+            <p><strong>Not part of this engagement:</strong> Building comparison content strategy would require separate scoping. Flagging it as an observation only.</p>
+        </div>
+        
+        <div class="observation">
+            <div class="observation-label">OBSERVATION #2</div>
+            <h3>Restaurant-Specific Searches Aren't Being Captured</h3>
+            
+            <p>As part of competitor SERP analysis, I noticed DoorDash ranks for "[Restaurant name] delivery [city]" searches even for restaurants on FoodHub's platform. This suggests customers searching for specific restaurants may not discover FoodHub as a delivery option.</p>
+            
+            <p><strong>Why it matters:</strong> These are high-intent, ready-to-order searches for restaurants FoodHub already partners with. The traffic goes to competitors by default.</p>
+            
+            <p><strong>Not part of this engagement:</strong> Building restaurant landing pages would require platform-level changes. Flagging as context only.</p>
+        </div>
+        
+        <div class="observation">
+            <div class="observation-label">OBSERVATION #3</div>
+            <h3>Local Search Volume Appears Uncaptured</h3>
+            
+            <p>While analyzing search volumes for the For Business keyword research, I noticed significant volume for City × Cuisine searches in markets where FoodHub operates. Competitors have built programmatic page systems to capture these searches. FoodHub's current architecture doesn't address local discovery searches at scale.</p>
+            
+            <p><strong>Why it matters:</strong> Local delivery searches represent immediate purchase intent in existing operating markets. This volume exists whether or not it's being captured.</p>
+            
+            <p><strong>Not part of this engagement:</strong> Programmatic local pages would require engineering resources and strategic prioritization. Flagging as an awareness point only.</p>
+        </div>
+        
+        <div class="observation">
+            <div class="observation-label">OBSERVATION #4</div>
+            <h3>Commission Savings Data Isn't Being Leveraged</h3>
+            
+            <p>During backlink analysis for the For Business site, I noticed limited citations from restaurant industry publications. FoodHub likely has compelling savings data (restaurants save 15-30% in commissions vs competitors) but it's not published in formats that media outlets cite.</p>
+            
+            <p><strong>Why it matters:</strong> Industry publications need data for stories on delivery economics. Publishing quarterly reports could generate authoritative backlinks that benefit domain authority across the entire platform, including For Business.</p>
+            
+            <p><strong>Not part of this engagement:</strong> Creating and distributing industry reports would require marketing resources and approval. Flagging as a potential opportunity for consideration.</p>
+        </div>
+        
+        <div class="observation">
+            <div class="observation-label">OBSERVATION #5</div>
+            <h3>AI Platforms Currently Don't Reference FoodHub</h3>
+            
+            <p>I don't optimize for AI platforms directly during this engagement. However, the work we do improving authoritative content, citations, and technical clarity naturally feeds into how AI systems surface brands. It's a byproduct, not a separate workstream.</p>
+            
+            <p><strong>Why it matters:</strong> As search behavior shifts toward AI-assisted discovery, being cited in authoritative sources becomes increasingly relevant. The technical SEO improvements we make to the For Business site help overall discoverability across all platforms.</p>
+            
+            <p><strong>Not part of this engagement:</strong> No specific AI optimization tactics included. This is context on how foundational SEO work benefits broader discovery over time.</p>
+        </div>
+        
+        <p style="margin-top: 3rem; font-size: 1.25rem; color: #666;">These observations explain some of the broader search landscape around FoodHub. They don't require action within this 6-month scope. If any become priorities later, they'd need separate discussion and resourcing.</p>
+    </div>
+</div>
+
+<!-- CTA -->
+<div class="cta">
+    <div class="container">
+        <h2>Let's Discuss Execution</h2>
+        <p>My default is to execute the agreed scope cleanly and quietly. If I see something that could materially help the business, I'll flag it clearly as optional and leave the decision with you.</p>
+        <p style="margin-top: 2rem;">
+            <a href="mailto:brnderboy@me.com">brnderboy@me.com</a>
+        </p>
