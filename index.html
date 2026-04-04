@@ -52,95 +52,88 @@
         .hidden-step { display: none; }
     </style>
 </head>
-<body class="antialiased selection:bg-emerald-600 selection:text-white pb-24 md:pb-0">
+<body class="antialiased selection:bg-violet-600 selection:text-white pb-24 md:pb-0">
 
     <!-- Sticky Mobile CTA -->
     <div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-4 z-50 md:hidden flex gap-2 shadow-[0_-10px_20px_rgba(0,0,0,0.05)]">
-        <a href="#join-form" class="w-full flex items-center justify-center bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-bold py-3 rounded text-sm uppercase transition-colors">
-            Join the Vendor Network
+        <a href="#join-form" class="w-full flex items-center justify-center bg-black text-white font-bold py-3 rounded text-sm uppercase transition-colors">
+            Get The Alerts
         </a>
     </div>
 
     <!-- Live Status Bar -->
     <div class="w-full bg-slate-900 text-white text-center py-2 px-4 text-sm font-bold uppercase tracking-wider flex items-center justify-center gap-2 border-b border-white/10">
-        <div class="w-2 h-2 rounded-full bg-emerald-400 animate-flash shadow-[0_0_8px_#34d399]"></div>
-        New Opportunities Sent to Network: <span id="countdown" class="font-mono text-lg ml-1 text-emerald-400">02:14</span>
+        <div class="w-2 h-2 rounded-full bg-violet-400 animate-flash shadow-[0_0_8px_#a78bfa]"></div>
+        New Opportunities Sent to Network: <span id="countdown" class="font-mono text-lg ml-1 text-violet-400">02:14</span>
     </div>
 
-    <!-- HERO SECTION WITH UPDATED SMILING VENDORS + GRADIENT -->
-    <div class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-950 border-b border-emerald-900/30">
-        <!-- Background Smiling Vendor Layer -->
-        <div class="absolute inset-0 z-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1533900298318-6b8da08a523e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center mix-blend-luminosity"></div>
-        
-        <!-- Animated Aura Overlay -->
-        <div class="absolute top-0 left-1/4 w-[600px] h-[600px] bg-emerald-500/10 rounded-full blur-[140px] -z-10 animate-pulse"></div>
-        <div class="absolute bottom-0 right-1/4 w-[600px] h-[600px] bg-teal-500/10 rounded-full blur-[140px] -z-10 animate-pulse" style="animation-delay: 1.5s"></div>
+    <!-- HERO SECTION -->
+    <div class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 border-b border-violet-900/30">
+        <div class="absolute inset-0 z-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1533900298318-6b8da08a523e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center mix-blend-luminosity"></div>
+        <div class="absolute top-0 left-1/4 w-[600px] h-[600px] bg-violet-500/10 rounded-full blur-[140px] -z-10 animate-pulse"></div>
         
         <header class="relative z-10 px-4 py-16 md:py-24 max-w-5xl mx-auto flex flex-col items-center justify-center text-center gap-10">
             <div class="flex flex-col items-center w-full">
-                <div class="inline-block bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest shadow-sm backdrop-blur-sm">
-                    ⚡️ The Discovery Platform for Vendors
+                <div class="inline-block bg-violet-500/20 border border-violet-500/30 text-violet-300 text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest shadow-sm backdrop-blur-sm">
+                    ⚡️ Real Event Opportunities, Sent Consistently
                 </div>
-                <h1 class="text-6xl md:text-8xl leading-none text-white relative w-full mb-4 font-anton">
-                    WE BRING VENDOR <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-500 uppercase">Opportunities To You</span>
+                <h1 class="text-6xl md:text-9xl leading-[0.85] text-white relative w-full mb-4 font-anton tracking-tighter">
+                    You Don’t Need More Events.<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-white to-violet-500 uppercase">You Need Better Ones.</span>
                 </h1>
-                <p class="text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto">
-                    Get access to real events, real crowds, and real customers. We plug your business into high-traffic experiences so you can stop hunting and start selling.
+                <p class="text-lg md:text-xl text-slate-300 font-medium leading-relaxed max-w-2xl mx-auto mt-6">
+                    We send real event opportunities you can actually act on. Everything from concerts, festivals, nightlife events, afterparties, pop-ups, and curated experiences.
                 </p>
             </div>
             
             <div class="w-full flex justify-center scroll-mt-24" id="join-form">
                 <div class="relative w-full max-w-md group text-left">
-                    <!-- Animated Arrow -->
                     <div id="form-arrow" class="absolute top-1/2 -left-10 lg:-left-14 transform -translate-y-1/2 z-20 pointer-events-none transition-opacity duration-300">
                         <div class="animate-point-right">
-                            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="filter drop-shadow-[0_0_12px_rgba(52,211,153,0.7)]">
+                            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="filter drop-shadow-[0_0_12px_rgba(167,139,250,0.7)]">
                                 <defs>
-                                    <linearGradient id="arrow-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-                                        <stop offset="0%" style="stop-color:#34d399" />
-                                        <stop offset="100%" style="stop-color:#2dd4bf" />
+                                    <linearGradient id="arrow-grad-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#8b5cf6" />
+                                        <stop offset="100%" style="stop-color:#c084fc" />
                                     </linearGradient>
                                 </defs>
-                                <path d="M13 17L18 12L13 7" stroke="url(#arrow-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M6 17L11 12L6 7" stroke="url(#arrow-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+                                <path d="M13 17L18 12L13 7" stroke="url(#arrow-grad-violet)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6 17L11 12L6 7" stroke="url(#arrow-grad-violet)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
                             </svg>
                         </div>
                     </div>
 
-                    <!-- SIGNUP FORM -->
                     <div id="signup-step" class="w-full bg-white p-8 rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.4)] border border-gray-100 relative z-10">
-                        <h3 class="text-3xl font-anton text-slate-900 mb-2 uppercase">Join the Network</h3>
-                        <p class="text-slate-500 text-sm mb-6 font-medium">Be the first to know when high-value event slots open up.</p>
+                        <h3 class="text-3xl font-anton text-slate-900 mb-2 uppercase text-center">Join the Alert Feed</h3>
+                        <p class="text-slate-500 text-sm mb-6 font-medium text-center italic">One good event can change your week. The right events can change your business.</p>
                         
                         <form class="flex flex-col gap-4" id="network-form">
-                            <input type="text" placeholder="Business Name" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 transition-all">
-                            <input type="text" placeholder="Contact Name" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 transition-all">
-                            <input type="email" placeholder="Email Address" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 transition-all">
-                            <input type="tel" placeholder="Phone (Optional)" class="w-full bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 transition-all">
-                            <input type="text" placeholder="Category (What you sell)" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100 transition-all">
+                            <input type="text" placeholder="Business Name" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-violet-500 transition-all text-center md:text-left">
+                            <input type="text" placeholder="Contact Name" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-violet-500 transition-all text-center md:text-left">
+                            <input type="email" placeholder="Email Address" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-violet-500 transition-all text-center md:text-left">
+                            <input type="tel" placeholder="Phone (Optional)" class="w-full bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-violet-500 transition-all text-center md:text-left">
+                            <input type="text" placeholder="Category (What you sell)" required class="bg-gray-50 border border-gray-200 text-slate-800 px-5 py-4 rounded-xl font-semibold outline-none focus:border-violet-500 transition-all text-center md:text-left">
                             
-                            <button type="submit" class="w-full bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-xl font-bold py-5 rounded-xl uppercase transition-all shadow-[0_8px_20px_rgba(16,185,129,0.3)] hover:-translate-y-1 mt-2">
-                                Get Vendor Opportunities
+                            <button type="submit" class="w-full bg-black hover:bg-violet-700 text-white text-xl font-anton py-5 rounded-xl uppercase transition-all shadow-xl mt-2 text-center">
+                                Join the Priority Network
                             </button>
                         </form>
                     </div>
 
-                    <!-- CONFIRMATION -->
-                    <div id="confirmation-step" class="hidden-step w-full bg-slate-900 p-8 rounded-3xl shadow-[0_20px_60px_rgba(0,0,0,0.6)] border border-slate-700 relative z-10 text-center">
-                        <div class="w-16 h-16 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-emerald-500/30">
-                            <i data-lucide="check" class="w-8 h-8 text-emerald-400"></i>
+                    <div id="confirmation-step" class="hidden-step w-full bg-slate-900 p-8 rounded-3xl border border-violet-500 relative z-10 text-center">
+                        <div class="w-16 h-16 bg-violet-500/20 rounded-full flex items-center justify-center mx-auto mb-6 border border-violet-500/30">
+                            <i data-lucide="check" class="w-8 h-8 text-violet-400"></i>
                         </div>
-                        <h3 class="text-2xl font-anton text-white mb-2 uppercase">You're on the list</h3>
-                        <p class="text-slate-400 text-sm mb-8 font-medium italic">We don't blast these opportunities publicly. You'll receive early access slots directly in your inbox.</p>
+                        <h3 class="text-2xl font-anton text-white mb-2 uppercase text-center">You're on the list</h3>
+                        <p class="text-slate-400 text-sm mb-8 font-medium italic text-center">We don't blast these opportunities publicly. You'll receive early access slots directly in your inbox.</p>
                         
                         <div class="bg-white/5 border border-white/10 rounded-2xl p-6 text-left space-y-4">
                              <div class="flex items-center gap-4">
-                                <i data-lucide="mail" class="w-5 h-5 text-emerald-400"></i>
+                                <i data-lucide="mail" class="w-5 h-5 text-violet-400 shrink-0"></i>
                                 <p class="text-white text-sm font-bold uppercase tracking-tight">Email Alerts Enabled</p>
                              </div>
                              <div class="flex items-center gap-4">
-                                <i data-lucide="zap" class="w-5 h-5 text-emerald-400"></i>
+                                <i data-lucide="zap" class="w-5 h-5 text-violet-400 shrink-0"></i>
                                 <p class="text-white text-sm font-bold uppercase tracking-tight">Priority Slot Access</p>
                              </div>
                         </div>
@@ -151,170 +144,210 @@
     </div>
 
     <!-- THE PROBLEM SECTION -->
-    <section class="py-20 md:py-32 bg-white border-b border-slate-100">
-        <div class="max-w-5xl mx-auto px-4 text-center">
-            <h2 class="text-4xl md:text-6xl font-anton text-slate-900 mb-8 uppercase leading-tight">Chasing events is a <span class="text-slate-400">full-time job</span> you didn't sign up for.</h2>
+    <section class="py-24 md:py-32 bg-white border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-20">
+                <!-- UPDATED PURPLE SEARCHING -->
+                <h2 class="text-5xl md:text-8xl font-anton text-slate-900 uppercase leading-[0.9] tracking-tighter">STOP <span class="text-violet-600">SEARCHING.</span><br>START RECEIVING.</h2>
+                <p class="text-2xl font-bold uppercase tracking-widest text-violet-600 mt-6">You don’t need more events. You need better ones.</p>
+            </div>
             
             <div class="grid md:grid-cols-3 gap-12 text-center">
-                <div class="flex flex-col items-center">
-                    <div class="bg-rose-50 w-14 h-14 rounded-full flex items-center justify-center mb-6">
-                        <i data-lucide="search-x" class="text-rose-600"></i>
+                <div class="flex flex-col items-center text-center">
+                    <div class="bg-slate-50 w-20 h-20 rounded-full flex items-center justify-center mb-8 border border-slate-100 shadow-sm">
+                        <i data-lucide="search-x" class="text-black w-10 h-10"></i>
                     </div>
-                    <h4 class="font-anton text-xl mb-3">Opportunities are Scattered</h4>
-                    <p class="text-slate-500 text-sm leading-relaxed">Checking dozens of sites and IG pages to find the next big market or festival is inefficient.</p>
+                    <h4 class="font-anton text-2xl mb-4 uppercase">Leads are Garbage</h4>
+                    <p class="text-slate-500 font-medium leading-relaxed">Stop digging through DMs and social pages for scraps. Searching for events is a full-time job you didn't sign up for.</p>
                 </div>
-                <div class="flex flex-col items-center">
-                    <div class="bg-rose-50 w-14 h-14 rounded-full flex items-center justify-center mb-6">
-                        <i data-lucide="alert-circle" class="text-rose-600"></i>
+                <div class="flex flex-col items-center text-center">
+                    <div class="bg-slate-50 w-20 h-20 rounded-full flex items-center justify-center mb-8 border border-slate-100 shadow-sm">
+                        <i data-lucide="lock" class="text-black w-10 h-10"></i>
                     </div>
-                    <h4 class="font-anton text-xl mb-3">The "Sold Out" Trap</h4>
-                    <p class="text-slate-500 text-sm leading-relaxed">By the time you see a public application link, the best vendor slots are already gone.</p>
+                    <h4 class="font-anton text-2xl mb-4 uppercase">Public is too late</h4>
+                    <p class="text-slate-500 font-medium leading-relaxed">By the time you see a public application link, the high-traffic spots are gone. We give you early access alerts.</p>
                 </div>
-                <div class="flex flex-col items-center">
-                    <div class="bg-rose-50 w-14 h-14 rounded-full flex items-center justify-center mb-6">
-                        <i data-lucide="users-2" class="text-rose-600"></i>
+                <div class="flex flex-col items-center text-center">
+                    <div class="bg-slate-50 w-20 h-20 rounded-full flex items-center justify-center mb-8 border border-slate-100 shadow-sm">
+                        <i data-lucide="bar-chart-3" class="text-black w-10 h-10"></i>
                     </div>
-                    <h4 class="font-anton text-xl mb-3">Unverified Audiences</h4>
-                    <p class="text-slate-500 text-sm leading-relaxed">Most events promise a crowd but deliver a graveyard. You need verified demand.</p>
+                    <h4 class="font-anton text-2xl mb-4 uppercase">Ghost Crowds</h4>
+                    <p class="text-slate-500 font-medium leading-relaxed">Most events deliver a graveyard. We only alert you when verified demand and traffic flows are confirmed.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- THE SOLUTION: OPPORTUNITY ENGINE -->
-    <section class="py-20 md:py-32 bg-violet-50 border-y border-violet-100 overflow-hidden">
-        <div class="max-w-6xl mx-auto px-4">
+    <!-- THE ALERT ENGINE -->
+    <section class="py-24 bg-violet-50 border-y border-violet-100">
+        <div class="max-w-7xl mx-auto px-4">
             <div class="flex flex-col md:flex-row items-center gap-16">
-                <div class="w-full md:w-1/2">
-                    <h2 class="text-5xl md:text-7xl font-anton text-slate-900 mb-6 uppercase leading-tight">The Engine for <span class="text-violet-600">Your Business</span></h2>
-                    <p class="text-lg text-slate-600 font-medium leading-relaxed mb-8">We aggregate high-attention opportunities and bring them directly to you. We verify the crowds and the campaign momentum before we even send the alert. <strong class="text-slate-900">Vendors in our network don't chase—they receive.</strong></p>
+                <div class="w-full md:w-1/2 text-left">
+                    <h2 class="text-5xl md:text-7xl font-anton text-slate-900 mb-8 uppercase leading-tight">The Alert Engine for <span class="text-violet-600">Your Business</span></h2>
+                    <p class="text-xl text-slate-600 font-medium leading-relaxed mb-8">This is not a marketplace. It is a structured way to evaluate and lock in premium slots. Every alert includes:</p>
                     
-                    <ul class="space-y-4">
-                        <li class="flex items-center gap-3">
-                            <div class="bg-violet-600 rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-white"></i></div>
-                            <span class="font-bold uppercase tracking-tight text-slate-700">Verified High-Traffic Events Only</span>
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <div class="bg-violet-600 rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-white"></i></div>
-                            <span class="font-bold uppercase tracking-tight text-slate-700">Direct-to-Inbox Early Access</span>
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <div class="bg-violet-600 rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-white"></i></div>
-                            <span class="font-bold uppercase tracking-tight text-slate-700">Demographic-Matched Opportunities</span>
-                        </li>
-                    </ul>
+                    <div class="grid grid-cols-2 gap-4 mb-10 text-left">
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="info" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Event Name</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Location</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="users" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Expected Crowd</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="target" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Audience Type</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Vendor Fit</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-violet-100">
+                            <i data-lucide="list-checks" class="w-5 h-5 text-violet-600"></i>
+                            <span class="text-sm font-bold uppercase tracking-tight">Requirements</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="w-full md:w-1/2 relative">
-                    <div class="absolute inset-0 bg-violet-600/10 blur-3xl rounded-full"></div>
-                    <div class="bg-white border-2 border-violet-200 p-8 rounded-3xl shadow-2xl relative overflow-hidden group">
-                        <div class="flex items-center gap-4 mb-8">
-                             <div class="w-12 h-12 bg-slate-900 rounded-xl flex items-center justify-center shadow-lg">
-                                <i data-lucide="bell" class="text-emerald-400 animate-bounce"></i>
+                
+                <div class="w-full md:w-1/2 relative text-center">
+                    <div class="bg-white border-2 border-violet-200 p-10 rounded-[3rem] shadow-2xl relative overflow-hidden group rotate-1">
+                        <div class="flex items-center gap-4 mb-8 text-left">
+                             <div class="w-16 h-16 bg-slate-900 rounded-2xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="bell" class="text-violet-400 animate-bounce w-8 h-8"></i>
                              </div>
                              <div>
                                 <p class="text-[10px] font-black uppercase text-slate-400 tracking-widest">New Opportunity Alert</p>
-                                <p class="font-anton text-xl text-slate-900 uppercase">Premium Slot: Lifestyle Expo</p>
+                                <p class="font-anton text-2xl text-slate-900 uppercase">Lifestyle Expo: Wynwood</p>
                              </div>
                         </div>
-                        <div class="space-y-3 opacity-60">
-                            <div class="h-2 bg-slate-100 rounded w-full"></div>
-                            <div class="h-2 bg-slate-100 rounded w-3/4"></div>
-                            <div class="h-2 bg-slate-100 rounded w-1/2"></div>
+                        <div class="space-y-4 text-left">
+                            <div class="flex justify-between border-b border-slate-50 pb-2">
+                                <span class="text-xs font-bold text-slate-400 uppercase">Crowd</span>
+                                <span class="text-xs font-black">2,500+ Active</span>
+                            </div>
+                            <div class="flex justify-between border-b border-slate-50 pb-2">
+                                <span class="text-xs font-bold text-slate-400 uppercase">Audience</span>
+                                <span class="text-xs font-black">18-35 Lifestyle</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-xs font-bold text-slate-400 uppercase">Fit</span>
+                                <span class="text-xs font-black">Apparel / F&B</span>
+                            </div>
                         </div>
-                        <div class="mt-8 bg-emerald-500 text-white font-anton text-center py-4 rounded-xl uppercase tracking-wider">Secure Slot</div>
+                        <div class="mt-10 bg-black text-white font-anton text-center py-5 rounded-2xl uppercase tracking-wider text-xl">Evaluate Opportunity</div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OPPORTUNITIES WE COVER -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-6xl font-anton text-center mb-20 uppercase tracking-tighter">Opportunities We Cover</h2>
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-8">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="mic-2" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Concerts</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="tent" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Festivals</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="moon" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Nightlife</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="party-popper" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Afterparties</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="store" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Pop-ups</span>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-slate-50 rounded-2xl flex items-center justify-center mb-4 border border-slate-100">
+                        <i data-lucide="sparkles" class="text-violet-600"></i>
+                    </div>
+                    <span class="font-anton text-sm uppercase">Curated</span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- HOW IT WORKS -->
-    <section class="py-20 md:py-32 bg-white relative">
-        <div class="text-center mb-20">
-            <h2 class="text-5xl md:text-7xl font-anton text-slate-900 mb-4 tracking-tighter uppercase">How It Works</h2>
-            <p class="text-xl text-slate-500 font-medium italic">Three steps to consistent deal flow.</p>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-4 relative">
-            <div class="hidden md:block absolute top-[45px] left-[10%] right-[10%] h-1 bg-gray-100 -z-10 rounded-full overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-r from-emerald-500 via-teal-500 to-violet-500 animate-path"></div>
+    <section class="py-24 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="text-center mb-20 text-center">
+                <h2 class="text-5xl md:text-7xl font-anton text-slate-900 mb-4 tracking-tighter uppercase">How It Works</h2>
+                <p class="text-xl text-slate-500 font-medium italic">A structured way to find and evaluate events.</p>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-12 md:gap-8">
-                <div class="flex flex-col items-center">
-                    <div class="w-20 h-20 rounded-full bg-white border-4 border-emerald-500 flex items-center justify-center text-3xl font-anton text-emerald-500 shadow-xl mb-8 relative z-10">01</div>
+            <div class="grid md:grid-cols-3 gap-12 text-center">
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full bg-white border-4 border-violet-500 flex items-center justify-center text-3xl font-anton text-violet-500 shadow-xl mb-8 relative z-10">01</div>
                     <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-lg text-center w-full min-h-[200px] flex flex-col justify-center">
                         <h3 class="text-xl font-anton text-slate-900 mb-3 uppercase">Join the Network</h3>
-                        <p class="text-slate-500 text-sm leading-relaxed">Create your profile and let us know what you sell. We only bring you relevant deals.</p>
+                        <p class="text-slate-500 text-sm leading-relaxed">Enter your details and business category. This initiates your spot in the alert feed.</p>
                     </div>
                 </div>
-                <div class="flex flex-col items-center">
-                    <div class="w-20 h-20 rounded-full bg-white border-4 border-teal-500 flex items-center justify-center text-3xl font-anton text-teal-500 shadow-xl mb-8 relative z-10">02</div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full bg-white border-4 border-violet-500 flex items-center justify-center text-3xl font-anton text-violet-500 shadow-xl mb-8 relative z-10">02</div>
                     <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-lg text-center w-full min-h-[200px] flex flex-col justify-center">
-                        <h3 class="text-xl font-anton text-slate-900 mb-3 uppercase">Get Notifications</h3>
-                        <p class="text-slate-500 text-sm leading-relaxed">Receive private alerts for events that fit your brand before they go public.</p>
+                        <h3 class="text-xl font-anton text-slate-900 mb-3 uppercase">Receive Alerts</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Get private notifications for high-fit events before public applications open.</p>
                     </div>
                 </div>
-                <div class="flex flex-col items-center">
+                <div class="flex flex-col items-center text-center">
                     <div class="w-20 h-20 rounded-full bg-white border-4 border-violet-500 flex items-center justify-center text-3xl font-anton text-violet-500 shadow-xl mb-8 relative z-10">03</div>
-                    <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-lg text-center w-full min-h-[200px] flex flex-col justify-center">
-                        <h3 class="text-xl font-anton text-slate-900 mb-3 uppercase">Choose & Secure</h3>
-                        <p class="text-slate-500 text-sm leading-relaxed">Review the floorplan and demand data, then lock in your spot instantly.</p>
+                    <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-lg text-center w-full min-h-[200px] flex flex-col justify-center text-center">
+                        <h3 class="text-xl font-anton text-slate-900 mb-3 uppercase">Act on the Best</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Review the data, check the requirements, and lock in the slots that matter most.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SOCIAL PROOF / RESULTS -->
-    <section class="py-20 md:py-32 bg-slate-900 text-white overflow-hidden relative">
-        <div class="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1540575861501-7ce0e1d1aa9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center"></div>
-        <div class="max-w-6xl mx-auto px-4 relative z-10 text-center">
-            <h2 class="text-4xl md:text-6xl font-anton uppercase mb-16">Results Delivered to Our Network</h2>
-            
-            <div class="grid md:grid-cols-3 gap-8 mb-20">
-                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md">
-                    <div class="text-5xl font-anton text-emerald-400 mb-2">50,000+</div>
-                    <p class="text-slate-400 font-bold uppercase tracking-widest text-[10px]">Attendees Reachable Yearly</p>
-                </div>
-                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md">
-                    <div class="text-5xl font-anton text-teal-400 mb-2">400+</div>
-                    <p class="text-slate-400 font-bold uppercase tracking-widest text-[10px]">Vendor Placements Secured</p>
-                </div>
-                <div class="p-10 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md">
-                    <div class="text-5xl font-anton text-violet-400 mb-2">4.5x</div>
-                    <p class="text-slate-400 font-bold uppercase tracking-widest text-[10px]">Avg. Increase in Vendor Sales</p>
-                </div>
+    <!-- FINAL CTA -->
+    <section class="py-24 bg-white border-t border-slate-100" id="final-cta">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-5xl md:text-8xl font-anton text-slate-900 mb-8 uppercase leading-none tracking-tighter text-center">Stop Hunting. Start Receiving.</h2>
+            <div class="w-full bg-slate-50 border border-slate-200 h-6 rounded-full overflow-hidden mb-8 shadow-inner">
+                <div class="h-full bg-gradient-to-r from-violet-500 to-violet-700 progress-bar-stripes w-[92%]"></div>
             </div>
-
-            <div class="max-w-3xl mx-auto bg-emerald-600 p-8 md:p-12 rounded-[2rem] transform -rotate-1 shadow-2xl">
-                <p class="font-anton text-2xl md:text-4xl leading-tight uppercase mb-4">"We sold out our entire inventory in 3 hours because the traffic flow was designed for conversion."</p>
-                <p class="text-emerald-100 font-bold uppercase tracking-widest text-xs">— Premium Apparel Vendor</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- URGENCY & FINAL CTA -->
-    <section class="py-20 md:py-32 bg-emerald-50 border-t border-emerald-100" id="final-cta">
-        <div class="max-w-3xl mx-auto px-4 text-center">
-            <h2 class="text-5xl md:text-7xl font-anton text-slate-900 mb-6 uppercase">Don't Miss the Next Drop.</h2>
-            <div class="w-full bg-white border border-emerald-200 h-6 rounded-full overflow-hidden mb-6 shadow-inner">
-                <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 progress-bar-stripes w-[92%]"></div>
-            </div>
-            <p class="text-emerald-600 font-black uppercase tracking-widest text-sm mb-10">
+            <p class="text-violet-600 font-black uppercase tracking-widest text-sm mb-12 text-center">
                 Network Capacity Warning: 92% Reached
             </p>
-            <p class="text-lg text-slate-600 mb-10 font-medium leading-relaxed">The best event opportunities never make it to the public. They are filled by vendors on our priority list first. Secure your place in the network to get first access to high-demand crowds.</p>
+            <p class="text-lg text-slate-600 mb-12 font-medium leading-relaxed text-center">The best event opportunities never make it to the public. They are filled by vendors on our priority list first. Secure your place to get first access to high-demand crowds.</p>
             
-            <a href="#join-form" class="block w-full text-center bg-slate-900 hover:bg-black text-white text-xl md:text-2xl font-black py-7 px-6 rounded-2xl uppercase transition-all shadow-[0_10px_40px_rgba(0,0,0,0.2)] border-b-4 border-slate-700 active:translate-y-0 active:border-b-0">
-                Join The Priority Network
+            <a href="#join-form" class="block w-full text-center bg-black hover:bg-violet-700 text-white text-xl md:text-3xl font-anton py-8 px-6 rounded-2xl uppercase transition-all shadow-2xl active:scale-95 text-center">
+                Join The Priority Feed
             </a>
-            <p class="mt-6 text-[10px] text-slate-400 font-bold uppercase tracking-widest">Access is not guaranteed. All applicants are vetted for quality.</p>
+            <p class="mt-8 text-[10px] text-slate-400 font-bold uppercase tracking-widest text-center">Access is not guaranteed. All applicants are vetted for quality.</p>
         </div>
     </section>
 
-    <footer class="text-center py-10 text-slate-400 text-sm font-bold uppercase tracking-widest bg-white border-t border-gray-100">
-        © 2026 VENDORENGINE PLATFORMS. ALL RIGHTS RESERVED.
+    <footer class="text-center py-16 text-slate-400 text-sm font-bold uppercase tracking-widest bg-slate-950 border-t border-white/10 text-center">
+        <div class="font-anton text-4xl mb-6 text-white uppercase tracking-tighter">Vendor<span class="text-violet-600">Engine</span></div>
+        <p class="text-[10px] opacity-50 mb-8 tracking-[0.4em]">One good event can change your business.</p>
+        <p class="text-[10px]">© 2026 VENDORENGINE PLATFORMS. ALL RIGHTS RESERVED.</p>
     </footer>
 
     <script>
